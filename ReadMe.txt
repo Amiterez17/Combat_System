@@ -1,9 +1,6 @@
 Assignment #02 - Combat System
 ==============================
 
-Scene: Assets/Scenes/Assignment_02.unity
-Unity version: 6000.3.26f1 (Unity 6.3 LTS)
-
 
 HOW TO PLAY
 -----------
